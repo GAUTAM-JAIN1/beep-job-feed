@@ -1,0 +1,6 @@
+- Case-sensitive alias lookup missed Bangalore. City keys now ignore case and surrounding spaces.
+- The parser took the last number in an experience range. It now takes the smallest, so 0–2 and 1–3 qualify.
+- Duplicate keys used raw text. Company and title now ignore case and surrounding spaces, and cities use their canonical spelling.
+- Search filters by eligibility, city and title, sorts by posted_on, then keeps the newest matching copy of each listing.
+- I discarded duplicate listings from the output. URLs and tracking parameters are irrelevant to the duplicate key.
+- GET /jobs serves the bundled JSON through Python's standard library.
